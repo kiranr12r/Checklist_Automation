@@ -1,0 +1,9 @@
+{
+  "name": "adat-client-gui",
+  "private": true,
+  "description": "Local UI that starts existing npm login/compare scripts. Does not modify Playwright tests.",
+  "scripts": {
+    "start": "node server.mjs",
+    "prototype": "npx --yes serve prototype -p 3456"
+  }
+}

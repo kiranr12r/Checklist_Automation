@@ -1,0 +1,18 @@
+Checklist automation — run on THIS PC only (not a website)
+
+Give clients this whole folder. Do not mix it with other project files.
+
+One-time setup
+1. Install Node.js 18 or newer from https://nodejs.org
+2. Open this folder in Command Prompt or PowerShell
+3. npm install
+4. npx playwright install chromium
+
+Every time
+1. Double-click client-gui\start-gui.bat
+2. Browser opens http://127.0.0.1:3470
+3. Enter URL, engagement, email, and password, then Sign in
+4. Run all checklists or tick sections
+5. When it finishes, keep the dated HTML report from Downloads
+
+More detail: client-gui\HOW-TO-RUN.txt

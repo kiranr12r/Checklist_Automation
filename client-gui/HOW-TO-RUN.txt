@@ -1,0 +1,17 @@
+Client checklist comparison — run on THIS PC only (not a website)
+
+One-time
+1. Install Node.js 18 or newer.
+2. In the project folder: npm install
+3. npx playwright install chromium
+
+Every time
+1. Double-click start-gui.bat  (or: cd client-gui  then  npm start)
+2. Browser opens http://127.0.0.1:3470
+3. Change URL or engagement if you need a different site/engagement.
+4. Sign in once (email + password). This PC remembers them. Later compares reuse the saved session.
+5. All checklists, or tick sections.
+6. If a run stopped: Continue last run  or  Start from beginning.
+7. When it finishes, the HTML report opens in a new tab and downloads automatically (file name includes date and time). Keep that Downloads copy so nothing is lost.
+
+This tool does not save questionnaire answers.

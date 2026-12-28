@@ -1,0 +1,23 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "login": "npx playwright test --project=setup",
+    "test": "npx playwright test --project=chromium",
+    "test:edge": "npx playwright test --project=\"Microsoft Edge\"",
+    "compare": "npx playwright test --project=chromium tests/question-api-comparison.spec.ts",
+    "fill": "npx playwright test --project=fill",
+    "report:html": "npx playwright test --project=report",
+    "record": "node record.mjs",
+    "codegen": "npx playwright codegen --channel msedge --user-data-dir=.\\edge-user-data"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
